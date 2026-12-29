@@ -105,8 +105,3 @@ Vite is a fast development tool used to set up and run frontend projects such as
 
 A controlled input is a form field whose value is managed by React state. We use it to keep the input and application data in sync, making it easier to validate and handle form submissions.
 
----
-
-## Practical Exercises
-
-The React Fundamentals exercises are implemented using individual reusable components inside the `src/components/` folder.
